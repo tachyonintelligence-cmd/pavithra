@@ -1,2 +1,5 @@
-# pavithra
-Digital visiting card — Pavithra [cb:16fde95d-177b-419f-8bd4-acf6866847fd]
+# Pavithra — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/pavithra/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
