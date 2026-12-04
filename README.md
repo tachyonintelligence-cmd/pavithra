@@ -1,5 +1,5 @@
 # Pavithra — Digital Visiting Card
 
-Live site: https://tachyonintelligence-cmd.github.io/pavithra/
+Live site: https://pavithra.tachyonintelligence.info/
 
 Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
